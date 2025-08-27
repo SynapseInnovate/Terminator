@@ -12,9 +12,7 @@
 *Identify • Analyze • Terminate • Secure*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Go Report Card](https://goreportcard.com/badge/github.com/SynapseInnovate/Terminator)](https://goreportcard.com/report/github.com/SynapseInnovate/Terminator)
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=terminator&metric=security_rating)](https://sonarcloud.io/dashboard?id=terminator)
-[![Maintainability](https://api.codeclimate.com/v1/badges/example/maintainability)](https://codeclimate.com/github/SynapseInnovate/Terminator/maintainability)
+[![Go Report Card](https://goreportcard.com/badge/github.com/SynapseInnovate/Terminator/backend)](https://goreportcard.com/report/github.com/SynapseInnovate/Terminator/backend)
 
 [🚀 Quick Start](#-quick-start) • 
 [📖 Documentation](https://github.com/SynapseInnovate/Terminator/wiki) • 
@@ -109,10 +107,10 @@ Terminator empowers DevOps teams, Platform Engineers, and Security professionals
 
 ## 🚀 Quick Start
 
-### 🔥 One-Line Installation
+<!-- ### 🔥 One-Line Installation
 ```bash
 curl -sSL https://install.terminator.dev | bash
-```
+``` -->
 
 ### 🐳 Docker Quick Run
 ```bash
@@ -123,10 +121,10 @@ docker run -d \
   terminator/terminator:latest
 ```
 
-### ⚡ Kubernetes Deployment
+<!-- ### ⚡ Kubernetes Deployment
 ```bash
 kubectl apply -f https://raw.githubusercontent.com/SynapseInnovate/Terminator/main/deploy/kubernetes.yaml
-```
+``` -->
 
 ### 🛠️ Development Setup
 ```bash
@@ -188,43 +186,6 @@ graph TB
     F --> G[📊 Cluster Resources]
 ```
 
-## 📈 Roadmap
-
-<details>
-<summary><strong>🎯 Current Sprint (v1.0)</strong></summary>
-
-- [x] Basic resource detection and cleanup
-- [x] Web dashboard with real-time updates
-- [x] Security vulnerability scanning
-- [ ] Advanced filtering and search
-- [ ] Resource dependency visualization
-- [ ] Automated cleanup policies
-
-</details>
-
-<details>
-<summary><strong>🚀 Next Release (v1.1)</strong></summary>
-
-- [ ] Multi-cluster support
-- [ ] Advanced RBAC analysis
-- [ ] Custom resource type support
-- [ ] API rate limiting and caching
-- [ ] Performance optimizations
-- [ ] Enhanced mobile experience
-
-</details>
-
-<details>
-<summary><strong>🌟 Future Vision (v2.0)</strong></summary>
-
-- [ ] AI-powered resource optimization
-- [ ] Predictive analytics for resource needs
-- [ ] Integration with cloud provider APIs
-- [ ] Advanced workflow automation
-- [ ] Team collaboration features
-- [ ] Enterprise SSO integration
-
-</details>
 
 ## 🤝 Community & Support
 
@@ -232,16 +193,16 @@ graph TB
 
 ### 💬 Join Our Community
 
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/terminator)
+<!-- [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/terminator)
 [![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://terminator.slack.com)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/terminator_k8s)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/terminator_k8s) -->
 
 ### 📚 Resources
-
+<!-- 
 [📖 **Documentation**](https://docs.terminator.dev) • 
 [🎥 **Video Tutorials**](https://youtube.com/terminator) • 
 [📝 **Blog**](https://blog.terminator.dev) • 
-[🎪 **Community Forum**](https://community.terminator.dev)
+[🎪 **Community Forum**](https://community.terminator.dev) -->
 
 </div>
 
@@ -278,7 +239,7 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENSE) fi
 
 ### 🚀 Ready to Terminate Cluster Chaos?
 
-**[Get Started Now](https://docs.terminator.dev/quickstart) • [See It In Action](https://demo.terminator.dev) • [Join Community](https://discord.gg/terminator)**
+<!-- **[Get Started Now](https://docs.terminator.dev/quickstart) • [See It In Action](https://demo.terminator.dev) • [Join Community](https://discord.gg/terminator)** -->
 
 *Made with ❤️ by the Terminator team and community contributors*
 

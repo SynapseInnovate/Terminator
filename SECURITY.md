@@ -21,8 +21,6 @@ Use GitHub's private vulnerability reporting feature:
 2. Click "Report a vulnerability"
 3. Fill out the security advisory form with detailed information
 
-### 📧 Email Reporting
-Send details to: `security@your-domain.com`
 
 Include the following information:
 - Type of issue (e.g., buffer overflow, SQL injection, cross-site scripting, etc.)
@@ -120,26 +118,6 @@ We use the following severity levels:
 - **Rollback Plan**: Have rollback procedures ready
 
 ## 🔒 Secure Configuration
-
-### Deployment Security
-```yaml
-# Example secure configuration
-apiVersion: v1
-kind: ServiceAccount
-metadata:
-  name: terminator
-  namespace: terminator-system
----
-apiVersion: rbac.authorization.k8s.io/v1
-kind: ClusterRole
-metadata:
-  name: terminator-viewer
-rules:
-- apiGroups: [""]
-  resources: ["pods", "services", "configmaps"]
-  verbs: ["get", "list", "watch"]
-# Add only necessary permissions
-```
 
 ### Network Security
 - Use network policies to restrict traffic

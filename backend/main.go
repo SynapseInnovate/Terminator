@@ -2,9 +2,9 @@ package main
 
 import (
 	"flag"
+	"github.com/SynapseInnovate/Terminator/backend/api"
 	"log"
 	"os"
-	"github.com/SynapseInnovate/Terminator/backend/api"
 )
 
 func main() {
