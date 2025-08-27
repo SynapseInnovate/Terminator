@@ -4,7 +4,7 @@ import (
 	"flag"
 	"log"
 	"os"
-	"terminator/api"
+	"github.com/SynapseInnovate/Terminator/backend/api"
 )
 
 func main() {

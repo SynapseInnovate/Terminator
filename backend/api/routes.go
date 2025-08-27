@@ -1,7 +1,7 @@
 package api
 
 import (
-	"terminator/controllers"
+	"github.com/SynapseInnovate/Terminator/backend/controllers"
 
 	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"

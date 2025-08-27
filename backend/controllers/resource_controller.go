@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"terminator/models"
-	"terminator/services"
+	"github.com/SynapseInnovate/Terminator/backend/models"
+	"github.com/SynapseInnovate/Terminator/backend/services"
 
 	"github.com/gin-gonic/gin"
 )

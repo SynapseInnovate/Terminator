@@ -1,4 +1,4 @@
-module terminator
+module github.com/SynapseInnovate/Terminator/backend
 
 go 1.24.0
 
